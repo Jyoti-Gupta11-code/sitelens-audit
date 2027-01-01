@@ -115,8 +115,8 @@ Grades: **A** (90–100), **B** (80–89), **C** (70–79), **D** (60–69), **F
 
 | Check | Category | Weight | Pass | Warn | Fail |
 | --- | --- | ---: | --- | --- | --- |
-| HTTPS | Security | 10 | Final URL uses `https:` | — | Final URL uses `http:` | |
- HSTS | Security | 4 | Strict-Transport-Security header with max-age ≥ 31536000 and includeSubDomains | Header present but weak policy | Header missing |
+| HTTPS | Security | 10 | Final URL uses `https:` | — | Final URL uses `http:` |
+ | HSTS | Security | 4 | Strict-Transport-Security header with max-age ≥ 31536000 and includeSubDomains | Header present but weak policy | Header missing |
 | Response Time | Performance | 8 | ≤ 800 ms | 801–2000 ms | > 2000 ms |
 | Page Size (HTML) | Performance | 5 | ≤ 150 KB | 150–500 KB | > 500 KB or truncated |
 | Title Tag | SEO | 10 | Single tag, 30–60 chars | Short, long, or duplicate | Missing or empty |
