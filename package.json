@@ -1,0 +1,66 @@
+{
+  "name": "sitelens-audit",
+  "version": "1.0.0",
+  "description": "Audit any website in seconds — SEO, speed, mobile and content checks with a scored report (TypeScript CLI)",
+  "type": "module",
+  "bin": {
+    "sitelens-audit": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "start": "node ./dist/cli.js",
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\""
+  },
+  "keywords": [
+    "seo",
+    "audit",
+    "cli",
+    "website",
+    "lighthouse",
+    "performance",
+    "accessibility",
+    "meta-tags",
+    "open-graph",
+    "broken-links",
+    "robots-txt",
+    "sitemap",
+    "typescript"
+  ],
+  "author": "Sanjay Kumar L",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sanjay-Hiweb/sitelens-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sanjay-Hiweb/sitelens-audit/issues"
+  },
+  "homepage": "https://github.com/Sanjay-Hiweb/sitelens-audit#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
